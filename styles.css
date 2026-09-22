@@ -27,7 +27,9 @@ h1, h2, h3 { font-family: 'Fraunces', serif; }
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  background: radial-gradient(1200px 600px at 70% -10%, #2a3a78 0%, var(--night-2, var(--night-2)) 40%, var(--night) 100%);
+  background:
+    linear-gradient(180deg, rgba(10, 16, 39, 0.42), rgba(10, 16, 39, 0.72)),
+    url("hero-jerusalem-hills.jpg") center 58% / cover no-repeat;
   background-color: var(--night);
   color: var(--cream);
   text-align: center;
@@ -36,6 +38,16 @@ h1, h2, h3 { font-family: 'Fraunces', serif; }
 }
 
 .hero-inner { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; }
+
+.photo-credit {
+  position: absolute;
+  right: 1rem;
+  bottom: 0.7rem;
+  z-index: 2;
+  color: rgba(253, 246, 233, 0.8);
+  font-size: 0.72rem;
+}
+.photo-credit a { color: inherit; text-underline-offset: 2px; }
 
 .kicker, .kicker {
   text-transform: uppercase;
@@ -373,7 +385,8 @@ footer a:hover { text-decoration: underline; }
 /* ---------- Responsive ---------- */
 @media (max-width: 700px) {
   .location-grid { grid-template-columns: 1fr; }
-  .hero { padding: 3.5rem 1.2rem 5.5rem; }
+  .hero { padding: 3.5rem 1.2rem 5.5rem; background-position: 55% center; }
+  .photo-credit { right: 0; left: 0; text-align: center; font-size: 0.68rem; }
   .dreidels span { display: none; }
   .count-unit { min-width: 62px; padding: 0.55rem 0.5rem; }
   .count-num { font-size: 1.5rem; }
