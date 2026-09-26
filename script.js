@@ -9,6 +9,39 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
   });
 });
 
+// Mobile hamburger menu
+(function initNavToggle() {
+  const toggle = document.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  if (!toggle || !menu) return;
+
+  const setOpen = (open) => {
+    menu.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  };
+  const isOpen = () => menu.classList.contains('open');
+
+  toggle.addEventListener('click', () => setOpen(!isOpen()));
+
+  // Close after choosing a link
+  menu.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => setOpen(false));
+  });
+
+  // Close when tapping outside the nav
+  document.addEventListener('click', (e) => {
+    if (isOpen() && !e.target.closest('.site-nav')) setOpen(false);
+  });
+
+  // Close on Escape
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && isOpen()) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+})();
+
 // Scroll reveal animation
 const observer = new IntersectionObserver(
   (entries) => {

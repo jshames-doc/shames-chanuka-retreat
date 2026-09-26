@@ -13,9 +13,26 @@
 <link rel="apple-touch-icon" href="favicon.svg">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
 
 <div class="stars" aria-hidden="true"></div>
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">🕎 Shames Retreat</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="#events">What's happening</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#location">Getting there</a></li>
+      <li><a href="#rsvp">Details</a></li>
+    </ul>
+  </div>
+</nav>
 
 <header class="hero">
   <div class="hero-inner">
