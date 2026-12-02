@@ -121,6 +121,18 @@ section { scroll-margin-top: 4.25rem; }
   outline-offset: 3px;
 }
 
+/* Weather notice banner */
+.weather-notice {
+  background: var(--night-2);
+  color: var(--cream);
+  text-align: center;
+  padding: 0.8rem 1.5rem;
+  border-bottom: 2px solid var(--gold-deep);
+  font-size: 0.95rem;
+}
+.weather-notice p { max-width: 760px; margin: 0 auto; }
+.weather-notice strong { color: var(--gold); }
+
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
